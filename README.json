@@ -19,7 +19,7 @@
             "open_issues": 14,
             "owner": "multi-agent-systems-failure-taxonomy",
             "repo": "MAST",
-            "stars": 443,
+            "stars": 444,
             "topics": []
           },
           "first_seen": "2026-08-29T01:11:17.548Z"
@@ -307,7 +307,7 @@
             "open_issues": 0,
             "owner": "zz-haooo",
             "repo": "ReCreate",
-            "stars": 170,
+            "stars": 171,
             "topics": []
           },
           "first_seen": "2026-08-29T01:11:17.548Z"
@@ -517,7 +517,7 @@
             "id": 1015665264,
             "language": "C",
             "license": "MIT",
-            "last_commit": "2026-11-27T04:31:30Z",
+            "last_commit": "2026-11-28T11:04:56Z",
             "open_issues": 44,
             "owner": "eunomia-bpf",
             "repo": "agentsight",
@@ -708,7 +708,7 @@
                 "open_issues": 136,
                 "owner": "TIGER-AI-Lab",
                 "repo": "ClawBench",
-                "stars": 1369,
+                "stars": 1376,
                 "topics": [
                   "agent-evaluation",
                   "agentic-ai",
@@ -864,7 +864,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T00:42:17.973Z",
+    "last_updated": "2026-11-28T22:57:35.724Z",
     "original_repository_info": {
       "archived": false,
       "description": "A collection of agent trajectory analysis techniques and benchmark",
