@@ -117,7 +117,7 @@
             "id": 1463160742,
             "language": "Python",
             "license": "MIT",
-            "last_commit": "2026-11-26T22:54:39Z",
+            "last_commit": "2026-11-30T23:56:50Z",
             "open_issues": 0,
             "owner": "xz-Sean",
             "repo": "cli_trajectory_analysis",
@@ -148,7 +148,7 @@
             "open_issues": 7,
             "owner": "ag2ai",
             "repo": "Agents_Failure_Attribution",
-            "stars": 396,
+            "stars": 397,
             "topics": [
               "agent",
               "autogen",
@@ -175,7 +175,7 @@
             "open_issues": 20,
             "owner": "microsoft",
             "repo": "AgentRx",
-            "stars": 171,
+            "stars": 172,
             "topics": []
           },
           "first_seen": "2026-08-29T01:11:17.548Z"
@@ -307,7 +307,7 @@
             "open_issues": 0,
             "owner": "zz-haooo",
             "repo": "ReCreate",
-            "stars": 171,
+            "stars": 172,
             "topics": []
           },
           "first_seen": "2026-08-29T01:11:17.548Z"
@@ -410,7 +410,28 @@
             "open_issues": 1,
             "owner": "RUCBM",
             "repo": "AgentProcessBench",
-            "stars": 38,
+            "stars": 37,
+            "topics": []
+          },
+          "first_seen": "2026-08-29T01:11:17.548Z"
+        },
+        {
+          "node_type": "item",
+          "title": "(arXiv 2026) MAESTRO: Multi-Agent Evaluation Suite for Testing, Reliability, and Observability [Paper",
+          "description": "] | Provides evaluation dimensions and testing infrastructure for multi-agent reliability and observability.",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": null,
+            "homepage": null,
+            "id": 1112096128,
+            "language": "Python",
+            "license": "Apache-2.0",
+            "last_commit": "2026-03-26T05:28:52Z",
+            "open_issues": 4,
+            "owner": "sands-lab",
+            "repo": "maestro",
+            "stars": 14,
             "topics": []
           },
           "first_seen": "2026-08-29T01:11:17.548Z"
@@ -432,27 +453,6 @@
             "owner": "David-Li0406",
             "repo": "ToolPRMBench",
             "stars": 14,
-            "topics": []
-          },
-          "first_seen": "2026-08-29T01:11:17.548Z"
-        },
-        {
-          "node_type": "item",
-          "title": "(arXiv 2026) MAESTRO: Multi-Agent Evaluation Suite for Testing, Reliability, and Observability [Paper",
-          "description": "] | Provides evaluation dimensions and testing infrastructure for multi-agent reliability and observability.",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": null,
-            "homepage": null,
-            "id": 1112096128,
-            "language": "Python",
-            "license": "Apache-2.0",
-            "last_commit": "2026-03-26T05:28:52Z",
-            "open_issues": 4,
-            "owner": "sands-lab",
-            "repo": "maestro",
-            "stars": 13,
             "topics": []
           },
           "first_seen": "2026-08-29T01:11:17.548Z"
@@ -517,11 +517,11 @@
             "id": 1015665264,
             "language": "C",
             "license": "MIT",
-            "last_commit": "2026-11-29T04:51:56Z",
-            "open_issues": 45,
+            "last_commit": "2026-11-30T22:36:54Z",
+            "open_issues": 32,
             "owner": "eunomia-bpf",
             "repo": "agentsight",
-            "stars": 809,
+            "stars": 813,
             "topics": [
               "agent",
               "ebpf",
@@ -568,7 +568,7 @@
             "open_issues": 0,
             "owner": "yzhao062",
             "repo": "grade",
-            "stars": 10,
+            "stars": 11,
             "topics": []
           },
           "first_seen": "2026-08-29T01:11:17.548Z"
@@ -626,7 +626,7 @@
             "open_issues": 11,
             "owner": "VectorInstitute",
             "repo": "unified-xai-evaluation-framework",
-            "stars": 4,
+            "stars": 3,
             "topics": []
           },
           "first_seen": "2026-10-27T21:29:43.816Z"
@@ -676,7 +676,7 @@
                 "open_issues": 21,
                 "owner": "uw-syfi",
                 "repo": "TraceLab",
-                "stars": 182,
+                "stars": 183,
                 "topics": [
                   "coding-agent",
                   "serving-infrastructure",
@@ -708,7 +708,7 @@
                 "open_issues": 136,
                 "owner": "TIGER-AI-Lab",
                 "repo": "ClawBench",
-                "stars": 1379,
+                "stars": 1388,
                 "topics": [
                   "agent-evaluation",
                   "agentic-ai",
@@ -750,7 +750,7 @@
                 "open_issues": 7,
                 "owner": "ag2ai",
                 "repo": "Agents_Failure_Attribution",
-                "stars": 396,
+                "stars": 397,
                 "topics": [
                   "agent",
                   "autogen",
@@ -819,7 +819,7 @@
                 "open_issues": 0,
                 "owner": "AutoResearch-Factory",
                 "repo": "SciPIvot",
-                "stars": 16,
+                "stars": 17,
                 "topics": [
                   "ai-for-science",
                   "ai-scientist",
@@ -864,7 +864,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T23:21:21.795Z",
+    "last_updated": "2026-12-01T07:55:22.256Z",
     "original_repository_info": {
       "archived": false,
       "description": "A collection of agent trajectory analysis techniques and benchmark",
@@ -876,7 +876,7 @@
       "open_issues": 2,
       "owner": "YintongHuo",
       "repo": "awesome-agent-trajectory",
-      "stars": 108,
+      "stars": 109,
       "topics": [
         "agent-trajectory",
         "agentic-ai",
