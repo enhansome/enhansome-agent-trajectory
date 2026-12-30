@@ -19,7 +19,7 @@
             "open_issues": 14,
             "owner": "multi-agent-systems-failure-taxonomy",
             "repo": "MAST",
-            "stars": 444,
+            "stars": 448,
             "topics": []
           },
           "first_seen": "2026-08-29T01:11:17.548Z"
@@ -40,7 +40,7 @@
             "open_issues": 2,
             "owner": "AutoResearch-Factory",
             "repo": "Agon",
-            "stars": 57,
+            "stars": 60,
             "topics": [
               "agent-orchestration",
               "agentic-ai",
@@ -79,7 +79,7 @@
             "open_issues": 1,
             "owner": "sola-st",
             "repo": "llm-agents-study",
-            "stars": 17,
+            "stars": 18,
             "topics": []
           },
           "first_seen": "2026-08-29T01:11:17.548Z"
@@ -117,11 +117,11 @@
             "id": 1463160742,
             "language": "Python",
             "license": "MIT",
-            "last_commit": "2026-12-02T10:46:03Z",
+            "last_commit": "2026-12-04T23:52:59Z",
             "open_issues": 0,
             "owner": "xz-Sean",
             "repo": "cli_trajectory_analysis",
-            "stars": 0,
+            "stars": 1,
             "topics": []
           },
           "first_seen": "2026-11-18T23:36:53.144Z"
@@ -145,10 +145,10 @@
             "language": "Python",
             "license": "MIT",
             "last_commit": "2026-10-30T20:20:59Z",
-            "open_issues": 7,
+            "open_issues": 8,
             "owner": "ag2ai",
             "repo": "Agents_Failure_Attribution",
-            "stars": 398,
+            "stars": 399,
             "topics": [
               "agent",
               "autogen",
@@ -175,7 +175,7 @@
             "open_issues": 20,
             "owner": "microsoft",
             "repo": "AgentRx",
-            "stars": 173,
+            "stars": 182,
             "topics": []
           },
           "first_seen": "2026-08-29T01:11:17.548Z"
@@ -193,10 +193,10 @@
             "language": "HTML",
             "license": null,
             "last_commit": "2026-08-27T12:56:46Z",
-            "open_issues": 1,
+            "open_issues": 2,
             "owner": "bingreeky",
             "repo": "AgenTracer",
-            "stars": 114,
+            "stars": 113,
             "topics": []
           },
           "first_seen": "2026-08-29T01:11:17.548Z"
@@ -214,10 +214,10 @@
             "language": "Python",
             "license": "CC-BY-4.0",
             "last_commit": "2026-04-27T02:40:42Z",
-            "open_issues": 2,
+            "open_issues": 3,
             "owner": "TraceElephant",
             "repo": "TraceElephant",
-            "stars": 40,
+            "stars": 41,
             "topics": []
           },
           "first_seen": "2026-08-29T01:11:17.548Z"
@@ -277,7 +277,7 @@
             "language": "Python",
             "license": null,
             "last_commit": "2026-11-20T05:44:49Z",
-            "open_issues": 0,
+            "open_issues": 1,
             "owner": "LogAnalysisTech",
             "repo": "TrajAudit",
             "stars": 3,
@@ -307,7 +307,7 @@
             "open_issues": 0,
             "owner": "zz-haooo",
             "repo": "ReCreate",
-            "stars": 172,
+            "stars": 173,
             "topics": []
           },
           "first_seen": "2026-08-29T01:11:17.548Z"
@@ -319,7 +319,7 @@
           "children": [],
           "repo_info": {
             "archived": false,
-            "description": "SCOPE: Self-evolving Context Optimization via Prompt Evolution - A framework for automatic prompt optimization",
+            "description": "[AAAI 2027] SCOPE: Self-evolving Context Optimization via Prompt Evolution - A framework for automatic prompt optimization",
             "homepage": null,
             "id": 1118604276,
             "language": "Python",
@@ -380,10 +380,10 @@
             "language": "Python",
             "license": "Apache-2.0",
             "last_commit": "2026-08-24T06:33:01Z",
-            "open_issues": 1,
+            "open_issues": 2,
             "owner": "alphadl",
             "repo": "AdaRubrics",
-            "stars": 369,
+            "stars": 371,
             "topics": [
               "agent-evaluation",
               "llm-evaluation",
@@ -407,10 +407,31 @@
             "language": "Python",
             "license": null,
             "last_commit": "2026-03-17T08:02:49Z",
-            "open_issues": 1,
+            "open_issues": 3,
             "owner": "RUCBM",
             "repo": "AgentProcessBench",
-            "stars": 37,
+            "stars": 39,
+            "topics": []
+          },
+          "first_seen": "2026-08-29T01:11:17.548Z"
+        },
+        {
+          "node_type": "item",
+          "title": "(arXiv 2026) MAESTRO: Multi-Agent Evaluation Suite for Testing, Reliability, and Observability [Paper",
+          "description": "] | Provides evaluation dimensions and testing infrastructure for multi-agent reliability and observability.",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": null,
+            "homepage": null,
+            "id": 1112096128,
+            "language": "Python",
+            "license": "Apache-2.0",
+            "last_commit": "2026-03-26T05:28:52Z",
+            "open_issues": 4,
+            "owner": "sands-lab",
+            "repo": "maestro",
+            "stars": 15,
             "topics": []
           },
           "first_seen": "2026-08-29T01:11:17.548Z"
@@ -432,27 +453,6 @@
             "owner": "David-Li0406",
             "repo": "ToolPRMBench",
             "stars": 15,
-            "topics": []
-          },
-          "first_seen": "2026-08-29T01:11:17.548Z"
-        },
-        {
-          "node_type": "item",
-          "title": "(arXiv 2026) MAESTRO: Multi-Agent Evaluation Suite for Testing, Reliability, and Observability [Paper",
-          "description": "] | Provides evaluation dimensions and testing infrastructure for multi-agent reliability and observability.",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": null,
-            "homepage": null,
-            "id": 1112096128,
-            "language": "Python",
-            "license": "Apache-2.0",
-            "last_commit": "2026-03-26T05:28:52Z",
-            "open_issues": 4,
-            "owner": "sands-lab",
-            "repo": "maestro",
-            "stars": 14,
             "topics": []
           },
           "first_seen": "2026-08-29T01:11:17.548Z"
@@ -517,11 +517,11 @@
             "id": 1015665264,
             "language": "C",
             "license": "MIT",
-            "last_commit": "2026-12-01T17:20:10Z",
-            "open_issues": 35,
+            "last_commit": "2026-12-28T17:32:09Z",
+            "open_issues": 74,
             "owner": "eunomia-bpf",
             "repo": "agentsight",
-            "stars": 813,
+            "stars": 848,
             "topics": [
               "agent",
               "ebpf",
@@ -547,7 +547,7 @@
             "open_issues": 8,
             "owner": "NJU-LINK",
             "repo": "CodeTracer",
-            "stars": 97,
+            "stars": 98,
             "topics": []
           },
           "first_seen": "2026-08-29T01:11:17.548Z"
@@ -559,8 +559,8 @@
           "children": [],
           "repo_info": {
             "archived": false,
-            "description": "Two-layer graph representation of LLM-agent runs (execution and dependency)",
-            "homepage": null,
+            "description": "Represent an AI agent run as a two-layer graph. Separate the order of execution from observed, declared, and inferred dependencies.",
+            "homepage": "https://viterbi-web.usc.edu/~yzhao010/grade.html",
             "id": 1276348885,
             "language": "Python",
             "license": "MIT",
@@ -569,7 +569,15 @@
             "owner": "yzhao062",
             "repo": "grade",
             "stars": 11,
-            "topics": []
+            "topics": [
+              "agent-auditing",
+              "ai-agents",
+              "dependency-graph",
+              "execution-traces",
+              "failure-attribution",
+              "llm-agents",
+              "python"
+            ]
           },
           "first_seen": "2026-08-29T01:11:17.548Z"
         }
@@ -591,11 +599,11 @@
             "id": 846543521,
             "language": "JavaScript",
             "license": "MIT",
-            "last_commit": "2026-11-12T06:37:51Z",
+            "last_commit": "2026-12-22T05:11:10Z",
             "open_issues": 0,
             "owner": "on-panda",
             "repo": "on-panda",
-            "stars": 65,
+            "stars": 69,
             "topics": [
               "agent-evaluation",
               "agent-trajectory",
@@ -673,10 +681,10 @@
                 "language": "Python",
                 "license": "Apache-2.0",
                 "last_commit": "2026-10-19T05:03:56Z",
-                "open_issues": 21,
+                "open_issues": 23,
                 "owner": "uw-syfi",
                 "repo": "TraceLab",
-                "stars": 183,
+                "stars": 193,
                 "topics": [
                   "coding-agent",
                   "serving-infrastructure",
@@ -704,11 +712,11 @@
                 "id": 1206519531,
                 "language": "Python",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-05T13:07:41Z",
-                "open_issues": 138,
+                "last_commit": "2026-12-13T03:00:56Z",
+                "open_issues": 175,
                 "owner": "TIGER-AI-Lab",
                 "repo": "ClawBench",
-                "stars": 1395,
+                "stars": 1460,
                 "topics": [
                   "agent-evaluation",
                   "agentic-ai",
@@ -747,10 +755,10 @@
                 "language": "Python",
                 "license": "MIT",
                 "last_commit": "2026-10-30T20:20:59Z",
-                "open_issues": 7,
+                "open_issues": 8,
                 "owner": "ag2ai",
                 "repo": "Agents_Failure_Attribution",
-                "stars": 398,
+                "stars": 399,
                 "topics": [
                   "agent",
                   "autogen",
@@ -774,10 +782,10 @@
                 "language": "Python",
                 "license": "MIT",
                 "last_commit": "2026-11-27T16:29:37Z",
-                "open_issues": 4,
+                "open_issues": 5,
                 "owner": "ulab-uiuc",
                 "repo": "AgentDebug",
-                "stars": 112,
+                "stars": 113,
                 "topics": []
               },
               "first_seen": "2026-08-29T01:11:17.548Z"
@@ -794,7 +802,7 @@
                 "id": 1057931536,
                 "language": "Python",
                 "license": "MIT",
-                "last_commit": "2026-08-17T05:11:58Z",
+                "last_commit": "2026-12-04T08:04:23Z",
                 "open_issues": 2,
                 "owner": "kfq20",
                 "repo": "AEGIS",
@@ -816,7 +824,7 @@
                 "language": "Python",
                 "license": "CC-BY-4.0",
                 "last_commit": "2026-10-19T03:48:13Z",
-                "open_issues": 0,
+                "open_issues": 1,
                 "owner": "AutoResearch-Factory",
                 "repo": "SciPIvot",
                 "stars": 17,
@@ -864,7 +872,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-02T14:37:49.915Z",
+    "last_updated": "2026-12-30T04:03:31.234Z",
     "original_repository_info": {
       "archived": false,
       "description": "A collection of agent trajectory analysis techniques and benchmark",
@@ -873,10 +881,10 @@
       "language": null,
       "license": "MIT",
       "last_commit": "2026-11-16T02:40:08Z",
-      "open_issues": 2,
+      "open_issues": 3,
       "owner": "YintongHuo",
       "repo": "awesome-agent-trajectory",
-      "stars": 109,
+      "stars": 116,
       "topics": [
         "agent-trajectory",
         "agentic-ai",
