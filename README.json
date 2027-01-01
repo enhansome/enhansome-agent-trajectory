@@ -19,7 +19,7 @@
             "open_issues": 14,
             "owner": "multi-agent-systems-failure-taxonomy",
             "repo": "MAST",
-            "stars": 448,
+            "stars": 450,
             "topics": []
           },
           "first_seen": "2026-08-29T01:11:17.548Z"
@@ -356,7 +356,7 @@
             "open_issues": 0,
             "owner": "Hert4",
             "repo": "trace2skill",
-            "stars": 4,
+            "stars": 5,
             "topics": []
           },
           "first_seen": "2026-08-29T01:11:17.548Z"
@@ -517,11 +517,11 @@
             "id": 1015665264,
             "language": "C",
             "license": "MIT",
-            "last_commit": "2026-12-28T17:32:09Z",
-            "open_issues": 74,
+            "last_commit": "2027-01-01T04:02:09Z",
+            "open_issues": 22,
             "owner": "eunomia-bpf",
             "repo": "agentsight",
-            "stars": 848,
+            "stars": 850,
             "topics": [
               "agent",
               "ebpf",
@@ -599,7 +599,7 @@
             "id": 846543521,
             "language": "JavaScript",
             "license": "MIT",
-            "last_commit": "2026-12-22T05:11:10Z",
+            "last_commit": "2026-12-30T05:14:41Z",
             "open_issues": 0,
             "owner": "on-panda",
             "repo": "on-panda",
@@ -713,10 +713,10 @@
                 "language": "Python",
                 "license": "Apache-2.0",
                 "last_commit": "2026-12-13T03:00:56Z",
-                "open_issues": 175,
+                "open_issues": 179,
                 "owner": "TIGER-AI-Lab",
                 "repo": "ClawBench",
-                "stars": 1460,
+                "stars": 1478,
                 "topics": [
                   "agent-evaluation",
                   "agentic-ai",
@@ -872,7 +872,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-30T04:03:31.234Z",
+    "last_updated": "2027-01-01T22:55:19.328Z",
     "original_repository_info": {
       "archived": false,
       "description": "A collection of agent trajectory analysis techniques and benchmark",
